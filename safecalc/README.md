@@ -1,7 +1,7 @@
 # SafeCalc
 SafeCalc is a simple, text/terminal-based, basic arithmetic calculator.   
 
-The program safely calculates an operation and returns the result or an error message. This version of safecalc only returns integer results and only allows for the use of two operators at a time.
+The program safely calculates an operation and returns the result or an error message. This version of safecalc only returns integer results and only allows for the use of two operands at a time.
 
 ## Setup
 
