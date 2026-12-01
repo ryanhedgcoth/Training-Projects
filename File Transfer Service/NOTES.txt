@@ -1,0 +1,13 @@
+query.c (rename?)
+
+1) a function for the I/O thread to pass off a raw request.
+	void (*) (int, ssize_t, void *)
+	args: int client_fd, void * raw_bytes, ssize_t size_raw_bytes
+ 
+	parse_query?
+	handle_request?
+	* dispatch_request_handler?
+
+2) a function to write all responses in the response_queue.	
+	If the response length is 0, drop the client, else write the response to the fd
+
